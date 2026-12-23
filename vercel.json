@@ -32,36 +32,35 @@
   ],
   "routes": [
     {
-      "src": "/teachers-training",
-      "dest": "/teachers-training.html",
-      "headers": {
-        "X-Robots-Tag": "index, follow"
-      },
-      "continue": true
-    },
-    {
-      "src": "/postpartum-fitness",
-      "dest": "/postpartum-fitness.html",
-      "headers": {
-        "X-Robots-Tag": "index, follow"
-      },
-      "continue": true
-    },
-    {
-      "src": "/postpartum",
-      "dest": "/postpartum-fitness.html",
-      "headers": {
-        "X-Robots-Tag": "index, follow"
-      },
-      "continue": true
-    },
-    {
-      "src": "/about",
+      "src": "/about/?",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|facebookexternalhit|WhatsApp|SkypeUriPreview).*" }],
       "dest": "/about.html",
       "headers": {
         "X-Robots-Tag": "index, follow"
-      },
-      "continue": true
+      }
+    },
+    {
+      "src": "/teachers-training/?",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|facebookexternalhit|WhatsApp|SkypeUriPreview).*" }],
+      "dest": "/teachers-training.html",
+      "headers": {
+        "X-Robots-Tag": "index, follow"
+      }
+    },
+    {
+      "src": "/(postpartum|postpartum-fitness)/?",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|facebookexternalhit|WhatsApp|SkypeUriPreview).*" }],
+      "dest": "/postpartum-fitness.html",
+      "headers": {
+        "X-Robots-Tag": "index, follow"
+      }
+    },
+    {
+      "src": "/(about|teachers-training|postpartum|postpartum-fitness)/?",
+      "dest": "/index.html",
+      "headers": {
+        "X-Robots-Tag": "index, follow"
+      }
     },
     {
       "src": "/teachers-training.html",
