@@ -13,7 +13,7 @@ export default function handler(req, res) {
       <title>Page Not Found | Yonitara Birth</title>
       <meta name="robots" content="noindex">
       <meta http-equiv="refresh" content="0;url=/">
-      <link rel="canonical" href="https://yonitara.com">
+      <link rel="canonical" href="https://yonitara.vercel.app">
     </head>
     <body>
       <p>Page not found. Redirecting to homepage...</p>

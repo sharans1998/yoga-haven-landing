@@ -14,7 +14,7 @@ export default function SEO({
   title = "Yonitara Birth - Empowering with Informed Choices",
   description = "Discover balance and wellness at Yonitara. Offering post-partum fitness, teacher training certification, and daily yoga classes.",
   image = "https://res.cloudinary.com/dyb4kpthp/image/upload/v1747830601/Yonitara-Home.png",
-  url = "https://yonitara.com",
+  url = "https://yonitara.vercel.app",
   type = "website",
   keywords = "yoga, wellness, fitness, postpartum, teacher training, yoga classes",
 }: SEOProps) {
@@ -23,7 +23,7 @@ export default function SEO({
     : `${title} | Yonitara Birth`;
 
   // Get the clean URL without .html extension
-  const cleanUrl = url ? url.replace(/\.html$/, "") : "https://yonitara.com";
+  const cleanUrl = url ? url.replace(/\.html$/, "") : "https://yonitara.vercel.app";
 
   // Ensure meta tags are immediately available for crawlers
   useEffect(() => {

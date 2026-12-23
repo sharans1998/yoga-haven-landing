@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://yonitara.com/sitemap.xml
+Sitemap: https://yonitara.vercel.app/sitemap.xml
 
 # Disallow any temporary files or directories
 Disallow: /tmp/
