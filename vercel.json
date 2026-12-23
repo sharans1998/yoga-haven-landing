@@ -96,6 +96,13 @@
       "continue": true
     },
     {
+      "src": "/(training(/call-back(/confirm)?)?|privacy-policy|terms-and-conditions)/?",
+      "dest": "/index.html",
+      "headers": {
+        "X-Robots-Tag": "index, follow"
+      }
+    },
+    {
       "src": "/(.*)",
       "status": 404,
       "dest": "/api/404.js",
