@@ -48,7 +48,7 @@ const PostpartumFitness = () => {
       <SEO
         title="Yonitara Birth - Postpartum Fitness"
         description="Discover our Postpartum Fitness Program designed to support your recovery after childbirth. Join us for a holistic approach to postpartum healing."
-        url="https://yonitara.com/postpartum-fitness"
+        url="https://yonitara.vercel.app/postpartum-fitness"
         image="https://res.cloudinary.com/dyb4kpthp/image/upload/v1747830601/Yonitara-_Abhyasa.png"
       />
       <Navbar />

@@ -41,7 +41,7 @@ const TeachersTraining = () => {
       <SEO
         title="Yonitara Birth - Teachers Training"
         description="Join our comprehensive Pre & Postnatal Yoga Teacher Training Certification. Become an expert in prenatal & postnatal yoga, childbirth education, Ayurveda, and Garbha Sanskar!"
-        url="https://yonitara.com/teachers-training"
+        url="https://yonitara.vercel.app/teachers-training"
         image="https://res.cloudinary.com/dyb4kpthp/image/upload/v1747830601/Yonitara-_TTC.png"
         keywords="Yoga, Pre & Postnatal Yoga, Teacher Training, Certification, Childbirth Education, Ayurveda, Garbha Sanskar"
       />

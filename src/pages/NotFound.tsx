@@ -18,7 +18,7 @@ const NotFound = () => {
       <SEO
         title="Page Not Found | Yonitara Birth"
         description="The requested page was not found. Please return to the Yonitara Birth homepage."
-        url="https://yonitara.com/404"
+        url="https://yonitara.vercel.app/404"
       />
       <div className="min-h-screen flex items-center justify-center bg-yoga-lilac">
         <div className="text-center max-w-md px-6">
