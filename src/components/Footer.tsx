@@ -8,7 +8,7 @@ import {
   Phone,
   Youtube,
 } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const Footer = () => {
   return (

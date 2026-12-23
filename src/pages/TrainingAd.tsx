@@ -1,7 +1,7 @@
 import MinimalFooter from "@/components/MinimalFooter";
 import MinimalHeader from "@/components/MinimalHeader";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const TrainingAd = () => {
   return (
